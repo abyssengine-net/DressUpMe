@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "guid": "aaa8dc91d7048bb9aab5ec20af348082",
+  "import": {
+    "filter": "point",
+    "wrap": "clamp",
+    "mipmaps": "off",
+    "type": "sprite",
+    "compression": "uncompressed",
+    "pixelsPerUnit": 1
+  }
+}

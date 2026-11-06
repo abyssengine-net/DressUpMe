@@ -1,0 +1,262 @@
+{
+  "abyssScene": 9,
+  "ui": {
+    "class": "WardrobeScreen"
+  },
+  "assets": [],
+  "entities": [
+    {
+      "id": 73100100000001,
+      "name": "Screen",
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "screen"
+        },
+        "UiStyleSheets": {
+          "sheets": [
+            {
+              "css": "ui/wardrobe.css",
+              "guid": "411b7dcdb3ff001fce536d2f4bcdffaa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 73100100000002,
+      "name": "Panel",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "panel"
+        }
+      }
+    },
+    {
+      "id": 73100100000003,
+      "name": "Header",
+      "parent": 1,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "header"
+        }
+      }
+    },
+    {
+      "id": 73100100000004,
+      "name": "Purse",
+      "parent": 2,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "purse"
+        }
+      }
+    },
+    {
+      "id": 73100100000005,
+      "name": "CoinIcon",
+      "parent": 3,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "coin"
+        },
+        "ImageNode": {
+          "image": {
+            "guid": "1f41582bcd0710ab3bd00a8f3df4d333",
+            "image": "ui/coin.png"
+          }
+        }
+      }
+    },
+    {
+      "id": 73100100000006,
+      "name": "CoinText",
+      "parent": 3,
+      "components": {
+        "Text": {
+          "0": "300"
+        },
+        "UiClasses": {
+          "0": "coins"
+        }
+      }
+    },
+    {
+      "id": 73100100000007,
+      "name": "WatchAd",
+      "parent": 2,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "watch"
+        }
+      }
+    },
+    {
+      "id": 73100100000008,
+      "name": "WatchAdLabel",
+      "parent": 6,
+      "components": {
+        "Text": {
+          "0": "Watch an ad"
+        },
+        "UiClasses": {
+          "0": "watch-label"
+        }
+      }
+    },
+    {
+      "id": 73100100000009,
+      "name": "Tabs",
+      "parent": 1,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "tabs"
+        }
+      }
+    },
+    {
+      "id": 73100100000010,
+      "name": "HairTab",
+      "parent": 8,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "tab"
+        }
+      }
+    },
+    {
+      "id": 73100100000011,
+      "name": "HairTabLabel",
+      "parent": 9,
+      "components": {
+        "Text": {
+          "0": "Hair"
+        },
+        "UiClasses": {
+          "0": "tab-label"
+        }
+      }
+    },
+    {
+      "id": 73100100000012,
+      "name": "TopsTab",
+      "parent": 8,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "tab"
+        }
+      }
+    },
+    {
+      "id": 73100100000013,
+      "name": "TopsTabLabel",
+      "parent": 11,
+      "components": {
+        "Text": {
+          "0": "Tops"
+        },
+        "UiClasses": {
+          "0": "tab-label"
+        }
+      }
+    },
+    {
+      "id": 73100100000014,
+      "name": "BottomsTab",
+      "parent": 8,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "tab"
+        }
+      }
+    },
+    {
+      "id": 73100100000015,
+      "name": "BottomsTabLabel",
+      "parent": 13,
+      "components": {
+        "Text": {
+          "0": "Bottoms"
+        },
+        "UiClasses": {
+          "0": "tab-label"
+        }
+      }
+    },
+    {
+      "id": 73100100000016,
+      "name": "ShoesTab",
+      "parent": 8,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "tab"
+        }
+      }
+    },
+    {
+      "id": 73100100000017,
+      "name": "ShoesTabLabel",
+      "parent": 15,
+      "components": {
+        "Text": {
+          "0": "Shoes"
+        },
+        "UiClasses": {
+          "0": "tab-label"
+        }
+      }
+    },
+    {
+      "id": 73100100000018,
+      "name": "ExtrasTab",
+      "parent": 8,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "tab"
+        }
+      }
+    },
+    {
+      "id": 73100100000019,
+      "name": "ExtrasTabLabel",
+      "parent": 17,
+      "components": {
+        "Text": {
+          "0": "Extras"
+        },
+        "UiClasses": {
+          "0": "tab-label"
+        }
+      }
+    },
+    {
+      "id": 73100100000020,
+      "name": "Cards",
+      "parent": 1,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "cards"
+        }
+      }
+    }
+  ]
+}

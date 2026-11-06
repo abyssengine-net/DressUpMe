@@ -1,0 +1,80 @@
+{
+  "abyssScene": 9,
+  "ui": {
+    "class": "ItemCard"
+  },
+  "assets": [],
+  "entities": [
+    {
+      "id": 73100200000001,
+      "name": "Card",
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "card"
+        },
+        "UiStyleSheets": {
+          "sheets": [
+            {
+              "css": "ui/wardrobe.css",
+              "guid": "411b7dcdb3ff001fce536d2f4bcdffaa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 73100200000002,
+      "name": "Icon",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "icon"
+        }
+      }
+    },
+    {
+      "id": 73100200000003,
+      "name": "Tag",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "tag"
+        }
+      }
+    },
+    {
+      "id": 73100200000004,
+      "name": "TagCoin",
+      "parent": 2,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "tag-coin"
+        },
+        "ImageNode": {
+          "image": {
+            "guid": "1f41582bcd0710ab3bd00a8f3df4d333",
+            "image": "ui/coin.png"
+          }
+        }
+      }
+    },
+    {
+      "id": 73100200000005,
+      "name": "TagText",
+      "parent": 2,
+      "components": {
+        "Text": {
+          "0": "100"
+        },
+        "UiClasses": {
+          "0": "tag-text"
+        }
+      }
+    }
+  ]
+}

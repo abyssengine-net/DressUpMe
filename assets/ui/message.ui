@@ -1,0 +1,143 @@
+{
+  "abyssScene": 9,
+  "ui": {
+    "class": "MessageBox"
+  },
+  "assets": [],
+  "entities": [
+    {
+      "id": 73100300000001,
+      "name": "Screen",
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "screen message-screen"
+        },
+        "UiStyleSheets": {
+          "sheets": [
+            {
+              "css": "ui/wardrobe.css",
+              "guid": "411b7dcdb3ff001fce536d2f4bcdffaa"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 73100300000002,
+      "name": "Box",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "box"
+        }
+      }
+    },
+    {
+      "id": 73100300000003,
+      "name": "BigCoin",
+      "parent": 1,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "big-coin"
+        },
+        "ImageNode": {
+          "image": {
+            "guid": "1f41582bcd0710ab3bd00a8f3df4d333",
+            "image": "ui/coin.png"
+          }
+        }
+      }
+    },
+    {
+      "id": 73100300000004,
+      "name": "Said",
+      "parent": 1,
+      "components": {
+        "Text": {
+          "0": "You gained 500 coins!"
+        },
+        "UiClasses": {
+          "0": "said"
+        }
+      }
+    },
+    {
+      "id": 73100300000005,
+      "name": "Detail",
+      "parent": 1,
+      "components": {
+        "Text": {
+          "0": "Thanks for watching to the end."
+        },
+        "UiClasses": {
+          "0": "detail"
+        }
+      }
+    },
+    {
+      "id": 73100300000006,
+      "name": "Buttons",
+      "parent": 1,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "buttons"
+        }
+      }
+    },
+    {
+      "id": 73100300000007,
+      "name": "Okay",
+      "parent": 5,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "button"
+        },
+        "UiFocusFirst": {}
+      }
+    },
+    {
+      "id": 73100300000008,
+      "name": "OkayLabel",
+      "parent": 6,
+      "components": {
+        "Text": {
+          "0": "Nice!"
+        },
+        "UiClasses": {
+          "0": "button-label"
+        }
+      }
+    },
+    {
+      "id": 73100300000009,
+      "name": "Watch",
+      "parent": 5,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "button primary"
+        }
+      }
+    },
+    {
+      "id": 73100300000010,
+      "name": "WatchLabel",
+      "parent": 8,
+      "components": {
+        "Text": {
+          "0": "Watch an ad"
+        },
+        "UiClasses": {
+          "0": "button-label"
+        }
+      }
+    }
+  ]
+}
