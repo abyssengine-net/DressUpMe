@@ -1,3 +1,5 @@
+<img width="1189" height="667" alt="dress-me-up" src="https://github.com/user-attachments/assets/92b6cb81-2bb4-47b7-b4f7-b0e9602042a4" />
+
 # DressUpMe
 
 A demo for [Abyss Engine](https://abyssengine.net) that shows the bridge between a web game's C# and
