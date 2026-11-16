@@ -1,7 +1,7 @@
 // The game's ads: a pretend rewarded ad the page draws over the game, as an ad network's script would.
 // Ads.ShowRewarded (scripts/Ads.cs) calls showRewarded here, and the game waits for what it gives back:
 // "completed" where the player watched to the end, "cancelled" where they skipped it.
-import { Game } from "../game.js";
+import { Game } from "./game.js";
 
 const SECONDS = 5;
 

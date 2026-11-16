@@ -1,0 +1,16 @@
+{
+  "abyssPlayer": 1,
+  "company": "Null Software",
+  "version": "0.1.0",
+  "icon": {
+    "path": "wardrobe/icons/hair-bob.png",
+    "guid": "1af13efae86337f8462c26ca002d30a8"
+  },
+  "copyright": "© 2026 Null Software LLC",
+  "window": {
+    "fullscreen": "windowed",
+    "width": 1280,
+    "height": 720,
+    "resizable": true
+  }
+}

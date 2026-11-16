@@ -44,7 +44,7 @@ public static class Game
 ```
 
 ```js
-import { Game } from "../game.js";
+import { Game } from "./game.js";
 const coins = await Game.coins();
 ```
 
