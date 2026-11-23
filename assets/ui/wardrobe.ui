@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "WardrobeScreen"
   },
@@ -10,9 +10,7 @@
       "name": "Screen",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "screen"
-        },
+        "UiClasses": "screen",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "panel"
-        }
+        "UiClasses": "panel"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 1,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "header"
-        }
+        "UiClasses": "header"
       }
     },
     {
@@ -51,9 +45,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "purse"
-        }
+        "UiClasses": "purse"
       }
     },
     {
@@ -62,9 +54,7 @@
       "parent": 3,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "coin"
-        },
+        "UiClasses": "coin",
         "ImageNode": {
           "image": {
             "guid": "1f41582bcd0710ab3bd00a8f3df4d333",
@@ -78,12 +68,8 @@
       "name": "CoinText",
       "parent": 3,
       "components": {
-        "Text": {
-          "0": "300"
-        },
-        "UiClasses": {
-          "0": "coins"
-        }
+        "Text": "300",
+        "UiClasses": "coins"
       }
     },
     {
@@ -93,9 +79,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "watch"
-        }
+        "UiClasses": "watch"
       }
     },
     {
@@ -103,12 +87,8 @@
       "name": "WatchAdLabel",
       "parent": 6,
       "components": {
-        "Text": {
-          "0": "Watch an ad"
-        },
-        "UiClasses": {
-          "0": "watch-label"
-        }
+        "Text": "Watch an ad",
+        "UiClasses": "watch-label"
       }
     },
     {
@@ -117,9 +97,7 @@
       "parent": 1,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "tabs"
-        }
+        "UiClasses": "tabs"
       }
     },
     {
@@ -129,9 +107,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -139,12 +115,8 @@
       "name": "HairTabLabel",
       "parent": 9,
       "components": {
-        "Text": {
-          "0": "Hair"
-        },
-        "UiClasses": {
-          "0": "tab-label"
-        }
+        "Text": "Hair",
+        "UiClasses": "tab-label"
       }
     },
     {
@@ -154,9 +126,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -164,12 +134,8 @@
       "name": "TopsTabLabel",
       "parent": 11,
       "components": {
-        "Text": {
-          "0": "Tops"
-        },
-        "UiClasses": {
-          "0": "tab-label"
-        }
+        "Text": "Tops",
+        "UiClasses": "tab-label"
       }
     },
     {
@@ -179,9 +145,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -189,12 +153,8 @@
       "name": "BottomsTabLabel",
       "parent": 13,
       "components": {
-        "Text": {
-          "0": "Bottoms"
-        },
-        "UiClasses": {
-          "0": "tab-label"
-        }
+        "Text": "Bottoms",
+        "UiClasses": "tab-label"
       }
     },
     {
@@ -204,9 +164,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -214,12 +172,8 @@
       "name": "ShoesTabLabel",
       "parent": 15,
       "components": {
-        "Text": {
-          "0": "Shoes"
-        },
-        "UiClasses": {
-          "0": "tab-label"
-        }
+        "Text": "Shoes",
+        "UiClasses": "tab-label"
       }
     },
     {
@@ -229,9 +183,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -239,12 +191,8 @@
       "name": "ExtrasTabLabel",
       "parent": 17,
       "components": {
-        "Text": {
-          "0": "Extras"
-        },
-        "UiClasses": {
-          "0": "tab-label"
-        }
+        "Text": "Extras",
+        "UiClasses": "tab-label"
       }
     },
     {
@@ -253,9 +201,7 @@
       "parent": 1,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "cards"
-        }
+        "UiClasses": "cards"
       }
     }
   ]

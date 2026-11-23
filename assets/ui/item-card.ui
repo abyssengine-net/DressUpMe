@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "ItemCard"
   },
@@ -11,9 +11,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "card"
-        },
+        "UiClasses": "card",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -30,9 +28,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "icon"
-        }
+        "UiClasses": "icon"
       }
     },
     {
@@ -41,9 +37,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "tag"
-        }
+        "UiClasses": "tag"
       }
     },
     {
@@ -52,9 +46,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "tag-coin"
-        },
+        "UiClasses": "tag-coin",
         "ImageNode": {
           "image": {
             "guid": "1f41582bcd0710ab3bd00a8f3df4d333",
@@ -68,12 +60,8 @@
       "name": "TagText",
       "parent": 2,
       "components": {
-        "Text": {
-          "0": "100"
-        },
-        "UiClasses": {
-          "0": "tag-text"
-        }
+        "Text": "100",
+        "UiClasses": "tag-text"
       }
     }
   ]

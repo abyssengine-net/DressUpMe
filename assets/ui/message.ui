@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "MessageBox"
   },
@@ -10,9 +10,7 @@
       "name": "Screen",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "screen message-screen"
-        },
+        "UiClasses": "screen message-screen",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "box"
-        }
+        "UiClasses": "box"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 1,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "big-coin"
-        },
+        "UiClasses": "big-coin",
         "ImageNode": {
           "image": {
             "guid": "1f41582bcd0710ab3bd00a8f3df4d333",
@@ -56,12 +50,8 @@
       "name": "Said",
       "parent": 1,
       "components": {
-        "Text": {
-          "0": "You gained 500 coins!"
-        },
-        "UiClasses": {
-          "0": "said"
-        }
+        "Text": "You gained 500 coins!",
+        "UiClasses": "said"
       }
     },
     {
@@ -69,12 +59,8 @@
       "name": "Detail",
       "parent": 1,
       "components": {
-        "Text": {
-          "0": "Thanks for watching to the end."
-        },
-        "UiClasses": {
-          "0": "detail"
-        }
+        "Text": "Thanks for watching to the end.",
+        "UiClasses": "detail"
       }
     },
     {
@@ -83,9 +69,7 @@
       "parent": 1,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "buttons"
-        }
+        "UiClasses": "buttons"
       }
     },
     {
@@ -95,9 +79,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button"
-        },
+        "UiClasses": "button",
         "UiFocusFirst": {}
       }
     },
@@ -106,12 +88,8 @@
       "name": "OkayLabel",
       "parent": 6,
       "components": {
-        "Text": {
-          "0": "Nice!"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Nice!",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -121,9 +99,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button primary"
-        }
+        "UiClasses": "button primary"
       }
     },
     {
@@ -131,12 +107,8 @@
       "name": "WatchLabel",
       "parent": 8,
       "components": {
-        "Text": {
-          "0": "Watch an ad"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Watch an ad",
+        "UiClasses": "button-label"
       }
     }
   ]
