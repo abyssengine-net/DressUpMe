@@ -1,7 +1,7 @@
 {
   "abyssScene": 1,
   "ui": {
-    "class": "MessageBox"
+    "class": "MessageBoxView"
   },
   "assets": [],
   "entities": [

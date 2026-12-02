@@ -1,7 +1,7 @@
 {
   "abyssScene": 1,
   "ui": {
-    "class": "WardrobeScreen"
+    "class": "WardrobeView"
   },
   "assets": [],
   "entities": [

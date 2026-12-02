@@ -233,7 +233,7 @@ internal sealed class Shown(Item? item, Kind kind)
 /// ad, a tab for each kind, and a card for each thing of the kind shown — tapped, worn, bought where
 /// it is not had and the coins are there, or an ad offered where they are not.
 /// </summary>
-partial class WardrobeScreen
+partial class WardrobeView
 {
     private readonly List<Shown> _shown = [];
     private Kind _tab = Kind.Tops;
@@ -243,7 +243,7 @@ partial class WardrobeScreen
     {
         Game.World = World;
         Wardrobe.Load(World);
-        Cards.Bind(_shown, (ItemCard card, Shown shown) => card.Show(shown, this));
+        Cards.Bind(_shown, (ItemCardView card, Shown shown) => card.Show(shown, this));
         Refresh();
     }
 
@@ -297,7 +297,7 @@ partial class WardrobeScreen
 
         if (shown.Item is { } item && !Wardrobe.Buy(World, item))
         {
-            MessageBox.Offer(World, item.Price - Wardrobe.Saved.Coins, this);
+            MessageBoxView.Offer(World, item.Price - Wardrobe.Saved.Coins, this);
             return;
         }
 
@@ -320,7 +320,7 @@ partial class WardrobeScreen
             int coins = result == AdResult.Completed ? Wardrobe.Offer.Full : Wardrobe.Offer.Skipped;
             Wardrobe.Earn(World, coins);
             Refresh();
-            MessageBox.Gained(World, coins, result);
+            MessageBoxView.Gained(World, coins, result);
         }
         catch (JSException failed)
         {
@@ -334,13 +334,13 @@ partial class WardrobeScreen
 }
 
 /// <summary>A card of the wardrobe, <c>ui/item-card.ui</c>: a thing's icon and its price, or that it is had or worn; or None, for nothing of its kind.</summary>
-partial class ItemCard
+partial class ItemCardView
 {
-    private WardrobeScreen? _wardrobe;
+    private WardrobeView? _wardrobe;
     private Shown? _shown;
 
     /// <summary>Shows <paramref name="shown"/>, telling <paramref name="wardrobe"/> as it is tapped.</summary>
-    internal void Show(Shown shown, WardrobeScreen wardrobe)
+    internal void Show(Shown shown, WardrobeView wardrobe)
     {
         _shown = shown;
         _wardrobe = wardrobe;
@@ -374,12 +374,12 @@ partial class ItemCard
 /// A message over the game, <c>ui/message.ui</c>: the coins an ad gave, or that a thing costs more
 /// than the player has, with an ad offered for it.
 /// </summary>
-partial class MessageBox
+partial class MessageBoxView
 {
     private static string s_said = string.Empty;
     private static string s_detail = string.Empty;
     private static string s_okay = string.Empty;
-    private static WardrobeScreen? s_offeredBy;
+    private static WardrobeView? s_offeredBy;
 
     /// <summary>Says the ad gave <paramref name="coins"/>, and how it ended.</summary>
     public static void Gained(World world, int coins, AdResult result)
@@ -390,17 +390,17 @@ partial class MessageBox
             : $"Skipped. Watched to the end, an ad gives {Wardrobe.Offer.Full}.";
         s_okay = "Nice!";
         s_offeredBy = null;
-        world.Ui.Open<MessageBox>(modal: true, sortOrder: 10);
+        world.Ui.Open<MessageBoxView>(modal: true, sortOrder: 10);
     }
 
     /// <summary>Says <paramref name="short"/> more coins are needed, offering an ad for them.</summary>
-    public static void Offer(World world, int @short, WardrobeScreen wardrobe)
+    public static void Offer(World world, int @short, WardrobeView wardrobe)
     {
         s_said = "Not enough coins";
         s_detail = $"You need {@short} more. An ad gives {Wardrobe.Offer.Full} watched to the end, {Wardrobe.Offer.Skipped} skipped.";
         s_okay = "Not now";
         s_offeredBy = wardrobe;
-        world.Ui.Open<MessageBox>(modal: true, sortOrder: 10);
+        world.Ui.Open<MessageBoxView>(modal: true, sortOrder: 10);
     }
 
     partial void OnShown()
@@ -417,7 +417,7 @@ partial class MessageBox
 
     partial void OnWatchClicked()
     {
-        WardrobeScreen? wardrobe = s_offeredBy;
+        WardrobeView? wardrobe = s_offeredBy;
         World.Ui.Close(Owner);
         if (wardrobe is not null)
         {
